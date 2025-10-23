@@ -1,0 +1,19 @@
+project_id = "tsybiaucxumwmisblmre"
+
+[functions.crop-advisor]
+verify_jwt = false
+
+[functions.chat-assistant]
+verify_jwt = false
+
+[functions.pest-detection]
+verify_jwt = false
+
+[functions.weather]
+verify_jwt = false
+
+[functions.agriculture-news]
+verify_jwt = false
+
+[functions.soil-recommendations]
+verify_jwt = false
